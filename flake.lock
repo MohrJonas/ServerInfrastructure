@@ -1,0 +1,83 @@
+{
+  "nodes": {
+    "comin": {
+      "inputs": {
+        "flake-compat": "flake-compat",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1770274537,
+        "narHash": "sha256-NLro1esp6LR+4PdzmiEiN7HCGD4mCxwmm8iYmKLa9/8=",
+        "owner": "nlewo",
+        "repo": "comin",
+        "rev": "92c3ede085c1c30b6d1ac900047d50bfe7d2ffa9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nlewo",
+        "repo": "comin",
+        "type": "github"
+      }
+    },
+    "flake-compat": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1765121682,
+        "narHash": "sha256-4VBOP18BFeiPkyhy9o4ssBNQEvfvv1kXkasAYd0+rrA=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "65f23138d8d09a92e30f1e5c87611b23ef451bf3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1770197578,
+        "narHash": "sha256-AYqlWrX09+HvGs8zM6ebZ1pwUqjkfpnv8mewYwAo+iM=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "00c21e4c93d963c50d4c0c89bfa84ed6e0694df2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "comin": "comin",
+        "nixpkgs": "nixpkgs",
+        "server-secrets": "server-secrets"
+      }
+    },
+    "server-secrets": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1770325999,
+        "narHash": "sha256-pXNBwKo/vmW219khI+1+nEDJxc+7oULjR5KUrBKDQeM=",
+        "ref": "refs/heads/main",
+        "rev": "46a1a10a888347a1cade4fc63d7ff44f59667659",
+        "shallow": true,
+        "type": "git",
+        "url": "ssh://git@github.com/mohrjonas/serversecrets"
+      },
+      "original": {
+        "shallow": true,
+        "type": "git",
+        "url": "ssh://git@github.com/mohrjonas/serversecrets"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
